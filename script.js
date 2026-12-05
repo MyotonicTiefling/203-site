@@ -10,7 +10,7 @@ document.getElementById("203-header").innerHTML=`<header>
                     <a href="library.html">Library</a>
                 </div>
             </div>
-            <a href="#contact">Contact Us</a>
+            <a href="#foot">Contact Us</a>
         </nav>
     </header>
     <hr>`
