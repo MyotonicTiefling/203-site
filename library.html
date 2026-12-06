@@ -20,10 +20,31 @@
                             <th>Author</th>
                             <th>Genre</th>
                         </tr>
+                        <tbody id="books"></tbody>
                     </table>
                 </section>
             </article>
         </main>
         <footer id="203-footer"></footer>
     </body>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.7.1/papaparse.min.js"></script>
+    <script>
+    Papa.parse("203books.csv",{
+        download: true,
+        header: true,
+        dynamicTyping: true,
+        error: function(fileerror){console.log("File error");}, /*fileio error stuff*/
+        complete: function(done){
+            const rows = done.data;
+            let str=""
+            rows.forEach(e => { /*note, ask teddy to reformat headers?, fixed manually in test file*/
+                str += "<tr><td>"+e.name+"</td><td>"+e.author+"</td><td>"+e.specifics+"</td></tr>";
+            });
+            document.getElementById("books").innerHTML = str;
+            console.log("added book successfully");
+        }
+    });
+    </script>
+
 </html>
