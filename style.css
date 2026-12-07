@@ -20,6 +20,7 @@ th{
 .navbar{
     display: flex;
     background-color: black;
+    align-items: center;
 }
 .navbar a, .drop {
     text-align: center;
@@ -85,9 +86,14 @@ th{
 .contact textarea{
     width: 173px;
     height: 200px;
+    resize: none;
+    overflow-y: auto;
 }
 .button{
     width: 75px;
+}
+.logo{
+    object-fit: cover;
 }
 .contact{
 

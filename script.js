@@ -1,6 +1,8 @@
 document.getElementById("203-header").innerHTML=`<header>
-        <nav class="navbar">
-            <a href="index.html">About</a>
+        <nav class="navbar">  
+            <a href="index.html">
+                <img src="logo.jpg" class="logo" width="40px" height="40px">
+            </a>
             <a href="schedule.html">Schedule</a>
             <div class="dropdown">
                 <a href="resources.html" class="drop">Resources<span class ="droparrow">&dtrif;</span></a>
